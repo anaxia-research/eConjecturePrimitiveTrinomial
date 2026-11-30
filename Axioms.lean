@@ -44,3 +44,8 @@ elab "#check_lattice_paths_axioms" : command => do
 #print axioms LatticePaths.shankar_inequality
 #print axioms LatticePaths.even_family_card_sq_le
 #print axioms LatticePaths.even_family_square
+#print axioms LatticePaths.Caged.five_term
+#print axioms LatticePaths.Caged.caged_lower
+#print axioms LatticePaths.Caged.piKm_isFullCycle
+#print axioms LatticePaths.Caged.cnt_piKm_le
+#print axioms LatticePaths.Caged.cyc_exact
