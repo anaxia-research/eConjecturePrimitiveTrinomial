@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "eConjecturePrimitiveTrinomial: Lean 4 and Julia programs for Parity Families of Lattice Paths"
+title: "eConjecturePrimitiveTrinomial: Lean 4 and Julia programs for Parity, Paths and Permutations"
 type: software
 authors:
   - family-names: Bhattacharjee
