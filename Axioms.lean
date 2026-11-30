@@ -49,3 +49,11 @@ elab "#check_lattice_paths_axioms" : command => do
 #print axioms LatticePaths.Caged.piKm_isFullCycle
 #print axioms LatticePaths.Caged.cnt_piKm_le
 #print axioms LatticePaths.Caged.cyc_exact
+#print axioms LatticePaths.TwoRows.matching_upper
+#print axioms LatticePaths.TwoRows.matching_lower
+#print axioms LatticePaths.TwoRows.matching_exact
+#print axioms LatticePaths.TwoRows.laminar
+#print axioms LatticePaths.TwoRows.twocut
+#print axioms LatticePaths.TwoRows.mismatched_upper
+#print axioms LatticePaths.TwoRows.mismatched_lower
+#print axioms LatticePaths.TwoRows.mismatched_exact

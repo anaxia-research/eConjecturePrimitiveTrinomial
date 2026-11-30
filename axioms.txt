@@ -1,4 +1,4 @@
-1367 theorems in the LatticePaths namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+2026 theorems in the LatticePaths namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'LatticePaths.ce_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LatticePaths.ce_self' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LatticePaths.ce_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -13,3 +13,11 @@
 'LatticePaths.Caged.piKm_isFullCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LatticePaths.Caged.cnt_piKm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LatticePaths.Caged.cyc_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.matching_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.matching_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.matching_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.laminar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.twocut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.mismatched_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.mismatched_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticePaths.TwoRows.mismatched_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
