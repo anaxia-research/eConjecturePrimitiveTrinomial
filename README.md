@@ -11,7 +11,7 @@ paper is an extended and elaborated version of the Hexagon deposit hexagon:2610.
 
 Lean 4.33.1 with Mathlib v4.33.1. Build with `lake build`; check axioms with
 `lake env lean Axioms.lean` (output in `axioms.txt`). There is no `sorry`. Every theorem in the
-`LatticePaths` namespace (102 theorems, including auxiliary ones) depends at most on the standard
+`LatticePaths` namespace (1367 theorems, including auxiliary ones) depends at most on the standard
 axioms `propext`, `Classical.choice` and `Quot.sound`. There is no `native_decide`.
 
 ### Formalised in general (all lengths)
@@ -33,6 +33,19 @@ Convention: a word of length m is a map `Fin m → Bool`, `true` = north step, a
 is the *last* step. With this convention the common-edge count is defined by recursion on the
 last step, which is exactly the append rule.
 
+`LatticePaths/General/Caged.lean` (caged subsequences, all lengths):
+
+| Lean name | statement | paper |
+|---|---|---|
+| `five_term` | the five-term inequality for a permutation of {1, ..., n} | Lemma (five-term inequality) |
+| `caged_lower` | every permutation of {1, ..., n}, n >= 2, has c >= floor(n/5) + 2 | Balachandran–Ramdas–Shankar, Theorem 1.1 |
+| `piKm_isFullCycle` | for K >= 2 the permutation pi_{K,m} of {1, ..., 4K+m} is one cycle of length 4K+m | Theorem (cycles of full length) |
+| `cnt_piKm_le` | for K >= 2 and m <= K-2, pi_{K,m} has c <= K + 1 | Theorem (cycles of full length) |
+| `cyc_exact` | for n >= 5 with n mod 5 != 4: some n-cycle has c = floor(n/5) + 2, and no permutation has smaller c | Theorem (cycles of full length) |
+
+Here `cnt f i j` is the number of positions k in [i, j] with f(k) between f(i) and f(j), and
+`IsFullCycle f n` says that f is a bijection of {1, ..., n} whose orbit of 1 is all of {1, ..., n}.
+
 ### Formalised only for small cases (finite checks by `decide +kernel`)
 
 `LatticePaths/Finite/PathChecks.lean` and `LatticePaths/Finite/EnumChecks.lean` are the 29 finite
@@ -47,10 +60,13 @@ They cover:
 - block families in dimensions 3 to 5;
 - the Eulerian, Mantaci and Desarmenien-Foata identities for n <= 7, plus P_5;
 - a caged example and the deformed Dumont counts;
+- the first-letter recurrence and the lower-zone formula for deformed Dumont sets, for n <= 4
+  (`LatticePaths/Finite/DumontFirstLetter.lean`);
 - Q_0..Q_24 and the two Hankel determinants;
 - the 2-Steiner matrix for n <= 10.
 
 **Not formalised.** The following are proved in the paper but are not formalised in general:
+- the closed form and the first-letter recurrences for deformed Dumont sets (checked for n <= 4 only);
 - that skeleton systems are extremal, and the Catalan classification;
 - the general count of skeletons (ballot numbers);
 - the binary rank of grid graphs;
