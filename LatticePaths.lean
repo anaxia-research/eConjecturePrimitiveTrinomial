@@ -1,4 +1,5 @@
 import LatticePaths.General.Shankar
+import LatticePaths.General.FreeEnd
 import LatticePaths.General.Caged
 import LatticePaths.General.TwoRows
 import LatticePaths.General.TwoRowsStar

@@ -10,7 +10,7 @@ paper is an extended and elaborated version of the Hexagon deposit hexagon:2610.
 
 Lean 4.33.1 with Mathlib v4.33.1. Build with `lake build`; check axioms with
 `lake env lean Axioms.lean` (output in `axioms.txt`). There is no `sorry`. Every theorem in the
-`LatticePaths` namespace (2026 theorems, including auxiliary ones) depends at most on the standard
+`LatticePaths` namespace (2080 theorems, including auxiliary ones) depends at most on the standard
 axioms `propext`, `Classical.choice` and `Quot.sound`. There is no `native_decide`.
 
 ### Formalised in general (all lengths)
@@ -31,6 +31,20 @@ axioms `propext`, `Classical.choice` and `Quot.sound`. There is no `native_decid
 Convention: a word of length m is a map `Fin m → Bool`, `true` = north step, and the index `0`
 is the *last* step. With this convention the common-edge count is defined by recursion on the
 last step, which is exactly the append rule.
+
+`LatticePaths/General/FreeEnd.lean` (free endpoints and pairs of odd families, all lengths):
+
+| Lean name | statement | paper |
+|---|---|---|
+| `free_step` | a labelled family of length m+2 splits into two labelled families of length m whose sizes add up to its size | proof of Theorem rect-free |
+| `cfam_bound` | a labelled family of length m has at most 2^(m/2) times as many members as the largest one of length m mod 2 | Theorem rect-free (labelled form) |
+| `free_family_card_le` | words of length m with pairwise common-edge counts of the parity of m (free endpoints): at most 2^(m/2) | Theorem rect-free |
+| `odd_family_card_le` | an odd family of words of length 2n+1 has at most 2^n members; hence M_od(n+1,n) <= 2^n | Corollary rect-free(i) |
+| `two_label_card_le` | two even families of length 2i with odd cross-intersections: at most 2^i members in all | proof of Proposition reg-kappa |
+| `kappa_le` | two odd families of one weight and length 2i+1 with even cross-intersections: at most 2^i members in all | Proposition reg-kappa |
+
+A labelled family is a set of pairs (u, lambda) with `ce m u u' + c lambda lambda' = m` modulo 2 for
+distinct members; parities are stated with `% 2` on natural numbers.
 
 `LatticePaths/General/Caged.lean` (caged subsequences, all lengths):
 
@@ -91,8 +105,19 @@ They cover:
 ## Exact computations
 
 - `python/`: Python and C programs that recompute every numerical statement of the paper in
-  exact arithmetic (see `python/README.md`).
-- `julia/`: the Julia programs of the earlier archive (`julia run_all.jl`).
+  exact arithmetic (see `python/README.md`). Added for version 2 of the paper:
+  - `v11_free_kappa.py`: maximum sets of words with free endpoints and their numbers; pairs of
+    odd families of paths to (a, a-1) (the quantity kappa of Proposition reg-kappa) and the
+    prefix-label identity used in its proof; the three-family example with 9 members;
+  - `v12_oddcat.py`: the odd families of 2^n paths to (n+1, n) for n <= 6 and the deletion
+    property of Proposition rect-delete;
+  - `v13_peck4.py`: the perfect matching of Proposition eul-peck4 in Shankar's posets Q_{4,l};
+  - `canon4/`: the polynomials Q_k(x) for k <= 120 (degree, log-concavity, nonreal zeros) and
+    the classification of forbidden sets of four letters (146 classes, 95 sequences, 22 classes
+    with forced blocks, 11194 sequences for canon permutations);
+  - `peck/`: normalized matching in Shankar's posets Q_{n,l} by exact maximum flow.
+- `julia/`: the Julia programs of the earlier archive (`julia run_all.jl`), and `julia/peck/`,
+  the Julia version of the normalized matching check (`julia run_all.jl 5:11 6:5 7:3 9:2`).
 
 ## License
 
