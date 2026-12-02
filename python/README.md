@@ -37,6 +37,10 @@ networkx (not essential), gcc.
     python3 v13_peck4.py 3                # Q_{4,l}, l <= 3: the perfect matching of Proposition eul-peck4 between
                                           # ranks 1 and 2 is valid, and a maximum matching is perfect
 
+    python3 v14_box2222.py                # Proposition hi-2222: largest odd family in the box (1,2,2,2) has 24 paths
+                                          # (exact clique search on 630 paths), so M_even(2,2,2,2) <= 96; the block
+                                          # family with pairs {0,1},{2,3} has 96 pairwise even paths
+
 `canon4/` (run inside the folder; Section 9 of the paper):
 
     python3 qk_fast.py 1 120              # Q_k(x) for k <= 120 by the three phases, written to data/Qk_k.txt
