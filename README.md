@@ -112,6 +112,8 @@ They cover:
   - `v12_oddcat.py`: the odd families of 2^n paths to (n+1, n) for n <= 6 and the deletion
     property of Proposition rect-delete;
   - `v13_peck4.py`: the perfect matching of Proposition eul-peck4 in Shankar's posets Q_{4,l};
+  - `v14_box2222.py`: the value M_even(2,2,2,2) = 96 of Proposition hi-2222 (largest odd family
+    of 24 paths in the box (1,2,2,2) by an exact clique search, and the block family of 96 paths);
   - `canon4/`: the polynomials Q_k(x) for k <= 120 (degree, log-concavity, nonreal zeros) and
     the classification of forbidden sets of four letters (146 classes, 95 sequences, 22 classes
     with forced blocks, 11194 sequences for canon permutations);
