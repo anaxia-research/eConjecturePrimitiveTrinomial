@@ -1,1 +1,11 @@
 .lake/
+python/c/mc
+python/c/caged
+python/c/mcount
+python/peck/nmflow
+python/canon4/lat4_brute
+python/canon4/data/
+python/canon4/classes.json
+python/canon4/classes.txt
+python/canon4/canon4_exact_k*.json
+__pycache__/
