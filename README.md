@@ -100,7 +100,11 @@ They cover:
 - that skeleton systems are extremal, and the Catalan classification;
 - the general count of skeletons (ballot numbers);
 - the binary rank of grid graphs;
-- all analytic results (Section 8 onwards).
+- all analytic results (Section 8 onwards), among them the following result of version 4:
+
+| author | result | Lean |
+|---|---|---|
+| Deep Bhattacharjee | the type D conjecture of Dey and Sivasubramanian: D_n^+ and D_n^- have only real zeros for every n >= 3 (Theorem eul-typeD, with the dominance Lemma eul-domD for n >= 100) | new mathematics, not formalized in Lean; proved in the paper (finite range 5 <= n <= 140 checked by `python/typeD/typed_dominance.py`) |
 
 ## Exact computations
 
@@ -132,7 +136,12 @@ They cover:
     subgroup (Proposition zs-small and Theorem zs-composite), which show that the conjecture
     s^(k)(Z_n) = n + k of Balachandran and Mazumdar fails in both directions;
   - `typeD/`: the descent polynomials of type D over even and odd elements, by direct enumeration for
-    n <= 11 and with an exact certificate of real zeros for 3 <= n <= 100 (Remark eul-typeD).
+    n <= 11 and with an exact certificate of real zeros for 3 <= n <= 100 (`typed_cert.py`).
+  Added for version 4:
+  - `typeD/typed_dominance.py`: the finite range of Theorem eul-typeD. For 5 <= n <= 140 it checks
+    in exact arithmetic the inequality (-1)^k D_n(t'_k) > (1 - t'_k)^n at rational points t'_k next
+    to the test points of Lemma eul-domD, their ordering, and the resulting sign changes (n for
+    D_n^+, n-2 for D_n^-/t); output in `typed_dominance.log` and `typed_dominance.json`.
 - `julia/`: the Julia programs of the earlier archive (`julia run_all.jl`), and `julia/peck/`,
   the Julia version of the normalized matching check (`julia run_all.jl 5:11 6:5 7:3 9:2`).
 

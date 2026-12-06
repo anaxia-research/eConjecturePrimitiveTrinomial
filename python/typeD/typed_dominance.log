@@ -1,0 +1,5 @@
+Theorem eul-typeD, finite range: n = 5..140 (15.2 s)
+ordering, inequality (eul-D3) and sign changes (n for D_n^+, n-2 for D_n^-/t) hold for all n
+smallest log((-1)^k D_n(t_k) / (1-t_k)^n) over all n, k: 1.259 at n = 5
+n=3: 2D^+ = [2, 10, 10, 2]  2D^- = [0, 12, 12, 0]
+n=4: 2D^+ = [2, 40, 108, 40, 2]  2D^- = [0, 48, 96, 48, 0]
