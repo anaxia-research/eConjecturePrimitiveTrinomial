@@ -118,6 +118,13 @@ They cover:
     the classification of forbidden sets of four letters (146 classes, 95 sequences, 22 classes
     with forced blocks, 11194 sequences for canon permutations);
   - `peck/`: normalized matching in Shankar's posets Q_{n,l} by exact maximum flow.
+  Added for version 3:
+  - `v15_peck5.py`: the seven product routes behind the symmetric chain decomposition of
+    Q_{5,l} for every l (Theorem eul-peck5), checked exactly, and explicit decompositions for
+    l <= 2;
+  - `perm7/`: an integer certificate, checked in exact arithmetic, that every odd family of
+    permutations of seven letters has at most 48 members, which gives the values 48 and 384 for
+    seven and eight letters (Proposition hi-perm8), and the program that produced it.
 - `julia/`: the Julia programs of the earlier archive (`julia run_all.jl`), and `julia/peck/`,
   the Julia version of the normalized matching check (`julia run_all.jl 5:11 6:5 7:3 9:2`).
 
