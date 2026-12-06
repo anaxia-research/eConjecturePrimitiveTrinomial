@@ -52,6 +52,26 @@ networkx (not essential), gcc.
                                           # of permutations of [7] has at most 48 members (needs numpy)
     python3 perm7/make_certificate.py 7   # how the certificate was produced: semidefinite program over the
                                           # irreducible representations of S_7, then rounding (needs cvxpy)
+    python3 v16_steiner_peak.py 150       # Theorems steiner-peak and steiner-asym: inverse of the 2-Steiner matrix
+                                          # of the path, exact characteristic polynomials, the largest coefficient
+                                          # strictly between 2(1-1/sqrt5)n-5 and 2(1-1/sqrt5)n, and |a_n| > |a_{n-1}|
+                                          # for n >= 16 (needs python-flint)
+
+`zerosum/` (run inside the folder; Section "Zero sums in restricted sequences"):
+
+    gcc -O2 -o restricted_exact restricted_exact.c && ./restricted_exact 4 16
+                                          # Proposition zs-small: s^(k)(Z_n) - (n+k) for 4 <= n <= 16 by exhaustive
+                                          # search (output in restricted_exact_4_16.txt); ./restricted_exact 15 3 18
+                                          # prints a zero-free sequence of length 18 with multiplicities <= 3
+    python3 check_small.py 9              # independent pure-Python check for n <= 9, and the lower bound 2f_k(n-1)+1
+    python3 composite_family.py 6         # Theorem zs-composite: the sequences on H u (1+H) are n-zero-free
+
+`typeD/` (run inside the folder; Remark eul-typeD):
+
+    gcc -O2 -o typed_enum typed_enum.c && for n in 2 3 4 5 6 7 8 9 10 11; do ./typed_enum $n; done > typed_enum.out
+                                          # D_n^+ and D_n^- by direct enumeration of the group D_n
+    python3 typed_cert.py 100             # checks the formula for 2D_n^{+-} against the enumeration (n <= 11) and
+                                          # certifies all zeros real for 3 <= n <= 100 (needs python-flint)
 
 `canon4/` (run inside the folder; Section 9 of the paper):
 

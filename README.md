@@ -125,6 +125,14 @@ They cover:
   - `perm7/`: an integer certificate, checked in exact arithmetic, that every odd family of
     permutations of seven letters has at most 48 members, which gives the values 48 and 384 for
     seven and eight letters (Proposition hi-perm8), and the program that produced it.
+  - `v16_steiner_peak.py`: the 2-Steiner distance matrix of a path; exact characteristic polynomials
+    for n <= 150 and the location of the largest coefficient (Theorems steiner-peak and steiner-asym);
+  - `zerosum/`: the restricted Erdos-Ginzburg-Ziv constants s^(k)(Z_n) for n <= 16 by exhaustive
+    search, with an independent check for n <= 9, and the zero-free sequences on two cosets of a
+    subgroup (Proposition zs-small and Theorem zs-composite), which show that the conjecture
+    s^(k)(Z_n) = n + k of Balachandran and Mazumdar fails in both directions;
+  - `typeD/`: the descent polynomials of type D over even and odd elements, by direct enumeration for
+    n <= 11 and with an exact certificate of real zeros for 3 <= n <= 100 (Remark eul-typeD).
 - `julia/`: the Julia programs of the earlier archive (`julia run_all.jl`), and `julia/peck/`,
   the Julia version of the normalized matching check (`julia run_all.jl 5:11 6:5 7:3 9:2`).
 
