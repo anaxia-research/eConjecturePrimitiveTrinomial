@@ -41,6 +41,18 @@ networkx (not essential), gcc.
                                           # (exact clique search on 630 paths), so M_even(2,2,2,2) <= 96; the block
                                           # family with pairs {0,1},{2,3} has 96 pairwise even paths
 
+## Checks added for version 3 of the paper
+
+    python3 v15_peck5.py 2                # Theorem eul-peck5: the seven one-coordinate routes of Table 7 (exact),
+                                          # the coefficient identities and middle bounds (exact, l <= 200; all l in
+                                          # the paper), and for l <= 2 an explicit symmetric chain decomposition of
+                                          # Q_{5,l} by maximum flow (needs networkx)
+    python3 perm7/check_certificate.py    # Proposition hi-perm8: exact integer check of the positive definite
+                                          # function on S_7 stored in perm7/perm7_certificate.npz; every odd family
+                                          # of permutations of [7] has at most 48 members (needs numpy)
+    python3 perm7/make_certificate.py 7   # how the certificate was produced: semidefinite program over the
+                                          # irreducible representations of S_7, then rounding (needs cvxpy)
+
 `canon4/` (run inside the folder; Section 9 of the paper):
 
     python3 qk_fast.py 1 120              # Q_k(x) for k <= 120 by the three phases, written to data/Qk_k.txt
