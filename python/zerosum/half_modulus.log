@@ -1,0 +1,11 @@
+Lemma zs-triples verified for 8 <= n <= 200: True
+k =  2, n =  4: every configuration has a zero sum
+k =  3, n =  6: zero-sum free configuration with d = 1
+k =  4, n =  8: every configuration has a zero sum
+k =  5, n = 10: zero-sum free configuration with d = 1
+k =  6, n = 12: every configuration has a zero sum
+k =  7, n = 14: zero-sum free configuration with d = 1
+k =  8, n = 16: every configuration has a zero sum
+k =  9, n = 18: zero-sum free configuration with d = 1
+k = 10, n = 20: every configuration has a zero sum
+k = 11, n = 22: zero-sum free configuration with d = 1

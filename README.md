@@ -105,6 +105,7 @@ They cover:
 | author | result | Lean |
 |---|---|---|
 | Deep Bhattacharjee | the type D conjecture of Dey and Sivasubramanian: D_n^+ and D_n^- have only real zeros for every n >= 3 (Theorem eul-typeD, with the dominance Lemma eul-domD for n >= 100) | new mathematics, not formalized in Lean; proved in the paper (finite range 5 <= n <= 140 checked by `python/typeD/typed_dominance.py`) |
+| Deep Bhattacharjee | the restricted Erdos-Ginzburg-Ziv constant at k = n/2 for n = 0 mod 4: s^(k)(Z_n) = n + k - 1 (Theorem zs-quarter, with Lemmas zs-triples and zs-kneserthree) | new mathematics, not formalized in Lean; proved in the paper (checks of Lemma zs-triples for n <= 200 and of the configurations of Step 2 for n <= 22 in `python/zerosum/half_modulus.py`) |
 
 ## Exact computations
 
@@ -137,6 +138,10 @@ They cover:
     s^(k)(Z_n) = n + k of Balachandran and Mazumdar fails in both directions;
   - `typeD/`: the descent polynomials of type D over even and odd elements, by direct enumeration for
     n <= 11 and with an exact certificate of real zeros for 3 <= n <= 100 (`typed_cert.py`).
+  Added for version 6:
+  - `zerosum/half_modulus.py`: checks for Theorem zs-quarter (Lemma zs-triples for 8 <= n <= 200, and the
+    configurations 0^k d^k R of Step 2 for n = 2k <= 22, where the parity of k decides); log in
+    `half_modulus.log`.
   Added for version 4:
   - `typeD/typed_dominance.py`: the finite range of Theorem eul-typeD. For 5 <= n <= 140 it checks
     in exact arithmetic the inequality (-1)^k D_n(t'_k) > (1 - t'_k)^n at rational points t'_k next
